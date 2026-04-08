@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# AI Models & Data
+*.pt
+*.mp4
+*.avi
+
+# OS files
+.DS_Store
+Thumbs.db

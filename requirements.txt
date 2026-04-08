@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+numpy
+confluent-kafka
+psycopg2-binary
+gradio
+pandas
+sqlalchemy
